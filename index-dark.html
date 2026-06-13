@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSE vs Specializations vs ECE — Branch Decoder</title>
+  <meta name="description" content="What you actually study in CSE, AI/ML, Data Science, Cyber Security, ISE, ECE and EEE — based on real curricula of top COMEDK colleges." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient grid backdrop -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav__brand">
+      <span class="nav__mark">//</span>
+      <span class="nav__title">Branch Decoder</span>
+    </div>
+    <nav class="nav__views" role="tablist" aria-label="Views">
+      <button class="viewtab is-active" data-view="explore" role="tab">Explore</button>
+      <button class="viewtab" data-view="compare" role="tab">Compare<span class="viewtab__badge" data-compare-count hidden>0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero__inner">
+        <p class="eyebrow" data-hero-eyebrow></p>
+        <h1 class="hero__title" data-hero-title></h1>
+        <p class="hero__lede" data-hero-lede></p>
+
+        <!-- Signature: the overlap spectrum -->
+        <figure class="spectrum" aria-label="How much each branch overlaps with core CSE">
+          <figcaption class="spectrum__cap">
+            <span>How much of the degree is shared with core CSE</span>
+            <span class="spectrum__scale"><i>100%</i><i>20%</i></span>
+          </figcaption>
+          <div class="spectrum__track" data-spectrum></div>
+          <p class="spectrum__hint">Click any bar to jump to that branch ↓</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ EXPLORE VIEW ============ -->
+    <section class="view view--explore is-active" data-view-panel="explore">
+      <!-- Theme legend / filter -->
+      <div class="legend" aria-label="Filter subjects by theme">
+        <span class="legend__label">Filter subjects:</span>
+        <div class="legend__chips" data-legend></div>
+      </div>
+
+      <!-- Common first year callout -->
+      <aside class="common" data-common></aside>
+
+      <!-- Branch grid -->
+      <div class="grid" data-grid></div>
+    </section>
+
+    <!-- ============ COMPARE VIEW ============ -->
+    <section class="view view--compare" data-view-panel="compare">
+      <div class="compare__pickbar">
+        <p class="compare__prompt">Pick <strong>2–3 branches</strong> to compare. Shared subjects fade back; <em>unique</em> ones light up.</p>
+        <div class="compare__picks" data-compare-picks></div>
+      </div>
+      <div class="compare__stage" data-compare-stage>
+        <p class="compare__empty">Select branches above to build a side-by-side.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__col">
+      <h3>COMEDK reality check</h3>
+      <ul data-footer-notes></ul>
+    </div>
+    <div class="footer__col">
+      <h3>Sources</h3>
+      <ul class="footer__sources" data-footer-sources></ul>
+      <p class="footer__disc" data-footer-disclaimer></p>
+    </div>
+  </footer>
+
+  <!-- ============ DETAIL OVERLAY ============ -->
+  <div class="detail" data-detail hidden aria-modal="true" role="dialog">
+    <div class="detail__scrim" data-detail-close></div>
+    <article class="detail__panel" data-detail-panel tabindex="-1"></article>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

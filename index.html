@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Branch Field Guide — CSE, its specializations & ECE</title>
+  <meta name="description" content="A field guide to what you actually study in CSE, AI/ML, Data Science, Cyber Security, ISE, ECE and EEE — from real curricula of top COMEDK colleges." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles-light.css" />
+</head>
+<body>
+  <!-- floating contents nav -->
+  <nav class="dock" aria-label="Branch index" data-dock></nav>
+
+  <!-- ============ MASTHEAD ============ -->
+  <header class="mast" id="top">
+    <div class="mast__meta" data-mast-meta></div>
+    <h1 class="mast__title" data-mast-title></h1>
+    <p class="mast__lede" data-mast-lede></p>
+    <div class="mast__index" data-mast-index></div>
+  </header>
+
+  <!-- ============ COMMON FIRST YEAR ============ -->
+  <section class="origin" data-origin></section>
+
+  <!-- ============ TOOLBAR ============ -->
+  <div class="toolbar" data-toolbar>
+    <span class="toolbar__label">Trace one thread</span>
+    <div class="toolbar__chips" data-legend></div>
+  </div>
+
+  <!-- ============ BRANCH SPREADS ============ -->
+  <main class="spreads" data-spreads></main>
+
+  <!-- ============ HEAD TO HEAD ============ -->
+  <section class="compare" id="compare">
+    <div class="compare-head">
+      <p class="kicker">Head to head</p>
+      <h2>Put them side by side</h2>
+      <p class="compare-sub">Pick 2–3 branches. The subjects they share fade back, so what stays lit is what actually sets each one apart.</p>
+    </div>
+    <div class="compare-picks" data-compare-picks></div>
+    <div class="compare-stage" data-compare-stage></div>
+  </section>
+
+  <!-- ============ COMPARISON MATRIX ============ -->
+  <section class="matrix-wrap" id="matrix">
+    <div class="matrix-head">
+      <p class="kicker">All seven at a glance</p>
+      <h2>The matrix</h2>
+      <p class="matrix-sub">How many subjects each branch spends on each theme. Tap a column to feel where its weight really sits.</p>
+    </div>
+    <div class="matrix-scroll"><table class="matrix" data-matrix></table></div>
+  </section>
+
+  <!-- ============ COLOPHON ============ -->
+  <footer class="colophon">
+    <div class="colophon__col">
+      <p class="kicker">COMEDK reality check</p>
+      <ul data-footer-notes></ul>
+    </div>
+    <div class="colophon__col">
+      <p class="kicker">Sources</p>
+      <ul class="colophon__sources" data-footer-sources></ul>
+      <p class="colophon__disc" data-footer-disclaimer></p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app-light.js"></script>
+</body>
+</html>
