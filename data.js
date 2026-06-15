@@ -54,7 +54,7 @@ window.CURRICULUM = {
   // Shown once so each branch page can stay focused on what's different.
   commonFirstYear: {
     note:
-      "In almost every Karnataka college, your 1st year is common across ALL branches — " +
+      "In almost every college, your 1st year is common across ALL branches — " +
       "CSE, ECE, EEE, mechanical, everyone sits the same papers. The branch only really " +
       "begins to bite from 3rd semester.",
     subjects: [

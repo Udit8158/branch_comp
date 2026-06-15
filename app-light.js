@@ -28,11 +28,6 @@
 
   /* ============================== MASTHEAD ============================== */
   function renderMast() {
-    $("[data-mast-meta]").innerHTML =
-      `<span>Field guide</span><span>${esc(DATA.meta.lastUpdated)}</span><span>${DATA.branches.length} branches</span>`;
-    $("[data-mast-title]").innerHTML = esc(DATA.meta.subtitle).replace(/(Wildly different)/i, "<em>$1</em>");
-    $("[data-mast-lede]").textContent = DATA.meta.intro;
-
     const idx = $("[data-mast-index]");
     DATA.branches.forEach(b => {
       const a = el("button", "toc");
