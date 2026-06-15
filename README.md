@@ -1,5 +1,7 @@
 # Branch Decoder — CSE vs Specializations vs ECE
 
+**Live:** https://branchcomp.vercel.app/
+
 An interactive page (light & dark builds) that breaks down what you *actually* study in each
 engineering branch (CSE, AI/ML, Data Science, Cyber Security, ISE, ECE, EEE), based on
 the real curricula of top Karnataka / COMEDK colleges. Built for a YouTube explainer.
